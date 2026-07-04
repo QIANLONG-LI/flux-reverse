@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE
+.lingma/
+
+# Decompiled output (large generated dirs)
+decompiled_all/
+decompiled_all_full/
+decompiled_all2/
+decompiled_merged/
+decompiled_output/
+decompiled_output2/
+decompiled_part2/
+decompiled_part3/
+temp_jar_extract/
+temp_jar_extract_full/
+temp_jar_extract_part2/
+temp_jar_extract_part3/
+extracted_classes/
+cfr_downloads/
+
+# Logs
+*.log
+
+# Generated outputs
+output/
+
+# Docx
+*.docx
+
+# WMS Client full installation (Eclipse RCP + JRE, not source code)
+WMS_CLIENT_V431-天津 新/

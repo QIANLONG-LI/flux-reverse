@@ -1,0 +1,1534 @@
+1
+POST /fluxWmsV3Serv/common.do?reqvar=getWMSes HTTP/1.1
+Content-type: application/x-www-form-urlencoded; charset=UTF-8
+RCTS001: -77,-76,-74,152
+RCTS011: -73,-75,-73,-73,-75,-82,301
+RCTS021: -114,89
+User-Agent: Jakarta Commons-HttpClient/3.1
+Host: wms.toread.com.cn:18686
+Content-Length: 0
+
+
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Set-Cookie: JSESSIONID=551E74B5F509CED502FFAD55B6BCBA3F; Path=/fluxWmsV3Serv/; HttpOnly
+file_encoding: UTF-8
+Content-Type: text/html
+Content-Length: 26
+Date: Sat, 04 Apr 2026 08:02:14 GMT
+
+V01TLT5XTVMsTkRDV01TOw==
+
+POST /fluxWmsV3Serv/common.do?reqvar=getWMSesBizWh HTTP/1.1
+Content-type: application/x-www-form-urlencoded; charset=UTF-8
+RCTS001: -77,-76,-74,152
+RCTS011: -73,-75,-73,-73,-75,-82,301
+RCTS013: -112,-102,-108,247
+RCTS022: -114,89
+RCTS021: -114,89
+User-Agent: Jakarta Commons-HttpClient/3.1
+Host: wms.toread.com.cn:18686
+Content-Length: 0
+
+
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Set-Cookie: JSESSIONID=4811DA214F5D8E5AA81FA0DD6B7C7E13; Path=/fluxWmsV3Serv/; HttpOnly
+file_encoding: UTF-8
+Content-Type: text/html
+Content-Length: 346
+Date: Sat, 04 Apr 2026 08:02:14 GMT
+
+SEJXTVMtPua1t+mTguS7kztKREZXTVMtPumHkeS4nOaWueS7kztKSldNUy0+5pmL5rGf5LuTO0tK
+V01TLT7lpKnmtKUy5Y+35LuT5bqTO1FEV01TLT7pnZLlspvku5M7U0hXTVMtPuS4iua1t+S7kztT
+Wk5FV1dNUy0+6IuP5bee5LuTO1RIV01TLT7lpKnmtKXpgIDotKfkuJPnlKjku5M7VEpORENXTVMt
+PuWkqea0peS7kztYQldNUy0+6KW/5a6J5LuTO1hMWS0+6IGU6JClO1pUV01TLT7kuK3lj7B3bXPm
+tYvor5Xku5M7X0RlZmF1bHRaR18tPjk7
+
+POST /fluxWmsV3Serv/sqlquery.do?reqvar=querySystemUserInfo HTTP/1.1
+Content-type: application/x-www-form-urlencoded; charset=UTF-8
+User-Agent: Jakarta Commons-HttpClient/3.1
+Host: wms.toread.com.cn:18686
+Content-Length: 275
+
+RCTS001=-77%2C-76%2C-74%2C152&RCTS002=-73%2C-75%2C-73%2C-73%2C-75%2C-82%2C301&RCTS003=-102%2C-109%2C-94%2C-147%2C-101%2C-93%2C-106%2C-77%2C-101%2C-93%2C-110%2C-144%2C-101%2C-93%2C-106%2C-77%2C-101%2C-93%2C-106%2C-77%2C-101%2C-93%2C-110%2C-144%2C-101%2C-93%2C-110%2C-76%2C2159
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Set-Cookie: JSESSIONID=8FFECC6E765DD2F364E4A36B43370128; Path=/fluxWmsV3Serv/; HttpOnly
+TORCH001: MzQzODJjMzUzMDJjMzQzODJjMzQzODJjMzUzMDJjMzUzNzJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzQzOTJjMzUzNTJjMzUzNTJjMzUzMzJjMzUzMDJjMzUzNjJjMzUzNzJjMzUzNTJjMzUzMTJjMzUzNzJjMzQzODJjMzQzOTJjMzUzMA==
+TORCH004: -74,-80,-80,-78,-75,-81,-82,-80,-76,-82,-73,-74,-75,685
+TORCH005: -81,-95,-95,-94,-92,-92,-79,-94,-80,-79,-78,-93,-93,-75,-95,-76,-79,-77,-94,-77,-90,-76,-79,-91,-77,-76,-76,-80,-73,-74,-75,-81,1866
+file_encoding: UTF-8
+Content-Type: text/html
+Content-Length: 264
+Date: Sat, 04 Apr 2026 08:02:18 GMT
+
+IyMjIzAyMDAyOSMjIyPmtYvor5XotKblj7cjIyMjNDk0ZDIwNTZjMmU3NWViMjI4ZTIzYjkwMzgy
+YzNhNjYjIyMjWSMjIyM3MjU2NjMzNiMjIyN3cHNhZG1pbiMjIyN3cHNhZG1pbiMjIyNZIyMjIzkj
+IyMjIyMjIyMjIyNudWxsIyMjI251bGwjIyMjbnVsbCMjIyM1IyMjIzUwMDAjIyMjTiMjIyNOIyMj
+IyMjIyMwIyMjIzAjIyMjTiMjIyM=
+
+POST /fluxWmsV3Serv/download.do?reqvar=checkUpdateV3 HTTP/1.1
+Plugin-Number: 20
+Plugin-1-id: 100
+Plugin-1-name: com.ibm.common.abc
+Plugin-1-version: 3.0.4.5
+Plugin-2-id: 200
+Plugin-2-name: com.ibm.rcp.platform
+Plugin-2-version: 3.0.3.5
+Plugin-3-id: 300
+Plugin-3-name: com.flux.wms.lang
+Plugin-3-version: 431.114
+Plugin-4-id: 350
+Plugin-4-name: com.flux.wms.common
+Plugin-4-version: 432.241
+Plugin-5-id: 380
+Plugin-5-name: com.flux.wms.print
+Plugin-5-version: 431.262
+Plugin-6-id: 400
+Plugin-6-name: com.flux.wms.base
+Plugin-6-version: 431.1010
+Plugin-7-id: 500
+Plugin-7-name: com.flux.wms.alert
+Plugin-7-version: 431.102
+Plugin-8-id: 550
+Plugin-8-name: com.flux.wms.billing
+Plugin-8-version: 431.109
+Plugin-9-id: 600
+Plugin-9-name: com.flux.wms.inbound
+Plugin-9-version: 431.122
+Plugin-10-id: 650
+Plugin-10-name: com.flux.wms.kpi
+Plugin-10-version: 431.108
+Plugin-11-id: 700
+Plugin-11-name: com.flux.wms.report
+Plugin-11-version: 431.109
+Plugin-12-id: 750
+Plugin-12-name: com.flux.wms.rule
+Plugin-12-version: 431.261
+Plugin-13-id: 780
+Plugin-13-name: com.flux.wms.storage
+Plugin-13-version: 431.118
+Plugin-14-id: 790
+Plugin-14-name: com.flux.wms.summeryQuery
+Plugin-14-version: 431.102
+Plugin-15-id: 800
+Plugin-15-name: com.flux.wms.task
+Plugin-15-version: 431.109
+Plugin-16-id: 850
+Plugin-16-name: com.flux.wms.outbound
+Plugin-16-version: 431.261
+Plugin-17-id: 880
+Plugin-17-name: com.flux.wms.ota
+Plugin-17-version: 431.108
+Plugin-18-id: 885
+Plugin-18-name: com.flux.wms.otb
+Plugin-18-version: 431.109
+Plugin-19-id: 890
+Plugin-19-name: com.flux.wms.otc
+Plugin-19-version: 431.102
+Plugin-20-id: 900
+Plugin-20-name: com.flux.wms.version
+Plugin-20-version: V4R3M1.109
+User-Agent: Jakarta Commons-HttpClient/3.1
+Host: wms.toread.com.cn:18686
+Content-Length: 0
+
+
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Set-Cookie: JSESSIONID=08FFF73725B15AD7709095BAA0C88B3D; Path=/fluxWmsV3Serv/; HttpOnly
+Plugin-1-serverVersion: 3.0.4.5
+Plugin-1-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/100-com.ibm.common.abc.update.zip
+Plugin-2-serverVersion: 3.0.3.5
+Plugin-2-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/200-com.ibm.rcp.platform.update.zip
+Plugin-3-serverVersion: 431.114
+Plugin-3-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/300-com.flux.wms.lang.update.zip
+Plugin-4-serverVersion: 432.241
+Plugin-4-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/350-com.flux.wms.common.update.zip
+Plugin-5-serverVersion: 431.264
+Plugin-5-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/380-com.flux.wms.print.update.zip
+Plugin-6-serverVersion: 431.1010
+Plugin-6-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/400-com.flux.wms.base.update.zip
+Plugin-7-serverVersion: 431.102
+Plugin-7-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/500-com.flux.wms.alert.update.zip
+Plugin-8-serverVersion: 431.109
+Plugin-8-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/550-com.flux.wms.billing.update.zip
+Plugin-9-serverVersion: 431.122
+Plugin-9-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/600-com.flux.wms.inbound.update.zip
+Plugin-10-serverVersion: 431.108
+Plugin-10-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/650-com.flux.wms.kpi.update.zip
+Plugin-11-serverVersion: 431.109
+Plugin-11-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/700-com.flux.wms.report.update.zip
+Plugin-12-serverVersion: 431.261
+Plugin-12-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/750-com.flux.wms.rule.update.zip
+Plugin-13-serverVersion: 431.119
+Plugin-13-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/780-com.flux.wms.storage.update.zip
+Plugin-14-serverVersion: 431.102
+Plugin-14-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/790-com.flux.wms.summeryQuery.update.zip
+Plugin-15-serverVersion: 431.109
+Plugin-15-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/800-com.flux.wms.task.update.zip
+Plugin-16-serverVersion: 431.261
+Plugin-16-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/850-com.flux.wms.outbound.update.zip
+Plugin-17-serverVersion: 431.108
+Plugin-17-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/880-com.flux.wms.ota.update.zip
+Plugin-18-serverVersion: 431.109
+Plugin-18-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/885-com.flux.wms.otb.update.zip
+Plugin-19-serverVersion: 431.102
+Plugin-19-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/890-com.flux.wms.otc.update.zip
+Plugin-20-serverVersion: V4R3M1.109
+Plugin-20-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/900-com.flux.wms.version.update.zip
+Plugin-MustUpdate: N
+Content-Type: text/html
+Content-Length: 0
+Date: Sat, 04 Apr 2026 08:02:18 GMT
+
+
+POST /fluxWmsV3Serv/sqlquery.do?reqvar=query HTTP/1.1
+Content-type: text/xml; charset=UTF-8
+RCTS001: -77,-76,-74,152
+_RCP_ENCODING: GBK
+TORCS001: MzQzODJjMzUzMDJjMzQzODJjMzQzODJjMzUzMDJjMzUzNzJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzQzOTJjMzUzNTJjMzUzNTJjMzUzMzJjMzUzMDJjMzUzNjJjMzUzNzJjMzUzNTJjMzUzMTJjMzUzNzJjMzQzODJjMzQzOTJjMzUzMA==
+TORCS002: 1775289742724
+TORCS003: 0b2a91b4633689c9248501983dccad6c
+User-Agent: Jakarta Commons-HttpClient/3.1
+Host: wms.toread.com.cn:18686
+Content-Length: 2058
+
+<?xml version="1.0" encoding="GBK"?>
+<L00>
+ <L0A00>BME2S</L0A00>
+ <L0A01>-128,-126,-141,-107,-126,-124,-136,-139,-125,927</L0A01>
+ <L0A02>-96,-91,-100,212</L0A02>
+ <L0A03 />
+ <L0A04>-73,-75,-73,-73,-75,-82,301</L0A04>
+ <L0A05>-92,-103,145</L0A05>
+ <L0A06>-108,-94,-92,219</L0A06>
+ <L0A07>-140,-138,-133,-138,-142,-126,-139,-146,902</L0A07>
+ <L0A08>-138,-142,-126,-139,-146,566</L0A08>
+ <L01>
+  <L02 />
+ </L01>
+ <LX01>
+  <LX0101>-108,-94,-101,-94,-92,-109,-57,-95,-110,-103,-92,-109,-98,-104,-103,-120,-98,-93,-69,-105,-90,-107,-94,-103,-109,-120,-95,-110,-103,-92,-109,-98,-104,-103,-120,-98,-93,-69,-95,-110,-103,-92,-109,-98,-104,-103,-120,-103,-90,-102,-94,-69,-95,-110,-103,-92,-109,-98,-104,-103,-120,-103,-90,-102,-94,-120,-94,-69,-95,-110,-103,-92,-109,-98,-104,-103,-120,-95,-104,-107,-102,-103,-90,-102,-94,-57,-95,-107,-104,-102,-57,-108,-114,-108,-120,-95,-110,-103,-92,-109,-98,-104,-103,-57,-144,-129,-126,-139,-126,-57,-108,-110,-91,-108,-114,-108,-109,-94,-102,-120,-109,-114,-105,-94,-57,-86,-57,-64,-112,-64,-57,-122,-135,-125,-57,-90,-92,-109,-98,-111,-94,-120,-95,-101,-90,-96,-57,-86,-57,-64,-114,-64,-57,-122,-135,-125,-57,-105,-90,-107,-94,-103,-109,-120,-95,-110,-103,-92,-109,-98,-104,-103,-120,-98,-93,-57,-86,-57,-64,-73,-64,-57,-122,-135,-125,-57,-95,-110,-103,-92,-109,-98,-104,-103,-120,-98,-93,-57,-130,-135,-57,-65,-57,-140,-126,-133,-126,-124,-141,-57,-95,-110,-103,-92,-109,-98,-104,-103,-120,-98,-93,-57,-127,-139,-136,-134,-57,-108,-114,-108,-120,-107,-104,-101,-94,-120,-107,-120,-95,-110,-103,-92,-109,-98,-104,-103,-57,-141,-76,-57,-144,-129,-126,-139,-126,-57,-141,-76,-71,-139,-136,-133,-126,-120,-130,-125,-57,-86,-57,-64,-144,-137,-140,-122,-125,-134,-130,-135,-64,-66,-57,-136,-139,-125,-126,-139,-57,-123,-146,-57,-105,-90,-107,-94,-103,-109,-120,-95,-110,-103,-92,-109,-98,-104,-103,-120,-98,-93,-69,-108,-97,-104,-112,-120,-108,-94,-106,-110,-94,-103,-92,-94,-57,24596</LX0101>
+  <LX0102 />
+  <LX0103 />
+  <LX0105 />
+  <LX0108 />
+  <LX0104 />
+  <LX0106 />
+  <LX0107 />
+ </LX01>
+</L00>
+
+
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Set-Cookie: JSESSIONID=3AE4EDC14900017DE2AD52915795ED74; Path=/fluxWmsV3Serv/; HttpOnly
+_SRV_ENCODING: UTF-8
+RESULT: 10
+Content-Type: text/plain;charset=UTF-8
+Transfer-Encoding: chunked
+Date: Sat, 04 Apr 2026 08:02:22 GMT
+
+<?xml version="1.0" encoding="UTF-8"?>
+<ROOT-OUT>
+  <RETURN-DATA DATA-SIZE="15">
+    <DATA-ITEM>
+      <FUNCTION_ID>W_BAS00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>............</FUNCTION_NAME>
+      <FUNCTION_NAME_E>SETUP</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_RUL00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>............</FUNCTION_NAME>
+      <FUNCTION_NAME_E>RULES</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_INB00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>............</FUNCTION_NAME>
+      <FUNCTION_NAME_E>INBOUND</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_STO00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>............</FUNCTION_NAME>
+      <FUNCTION_NAME_E>INVENTORY</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_OTB00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>............</FUNCTION_NAME>
+      <FUNCTION_NAME_E>OUTBOUND</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_TAS00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>............</FUNCTION_NAME>
+      <FUNCTION_NAME_E>TASKS</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_BIL00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>......</FUNCTION_NAME>
+      <FUNCTION_NAME_E>Billing</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_ALT00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>......</FUNCTION_NAME>
+      <FUNCTION_NAME_E>Alert</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_KPI00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>KPI</FUNCTION_NAME>
+      <FUNCTION_NAME_E>KPI</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_REP00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>......</FUNCTION_NAME>
+      <FUNCTION_NAME_E>REPORT</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_DCK00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>............</FUNCTION_NAME>
+      <FUNCTION_NAME_E>Dock Management</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_VAS00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>............</FUNCTION_NAME>
+      <FUNCTION_NAME_E>Value Added Service</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_EXP00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>............</FUNCTION_NAME>
+      <FUNCTION_NAME_E>Exception Handling</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_UAS00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>............</FUNCTION_NAME>
+      <FUNCTION_NAME_E>Industry Plugin</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_RES00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>............</FUNCTION_NAME>
+      <FUNCTION_NAME_E>Resource Management</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+  </RETURN-DATA>
+  <RETURN-MESSAGE>
+    <MESSAGE-ITEM>0000Get Record Success,Return 15 Records.</MESSAGE-ITEM>
+    <MESSAGE-CODE>0000</MESSAGE-CODE>
+    <MESSAGE-MESSAGE>0000Get Record Success,Return 15 Records.</MESSAGE-MESSAGE>
+    <MESSAGE-SQL />
+    <MESSAGE-TOTALCOUNT>15</MESSAGE-TOTALCOUNT>
+    <MESSAGE-PAGEINDEX>1</MESSAGE-PAGEINDEX>
+    <MESSAGE-PAGESIZE>100</MESSAGE-PAGESIZE>
+    <MESSAGE-MAINKEY />
+    <MESSAGE-ORDERBYLIST />
+  </RETURN-MESSAGE>
+</ROOT-OUT>
+
+
+POST /fluxWmsV3Serv/sqlquery.do?reqvar=query HTTP/1.1
+Content-type: text/xml; charset=UTF-8
+RCTS001: -77,-76,-74,152
+_RCP_ENCODING: GBK
+TORCS001: MzQzODJjMzUzMDJjMzQzODJjMzQzODJjMzUzMDJjMzUzNzJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzQzOTJjMzUzNTJjMzUzNTJjMzUzMzJjMzUzMDJjMzUzNjJjMzUzNzJjMzUzNTJjMzUzMTJjMzUzNzJjMzQzODJjMzQzOTJjMzUzMA==
+TORCS002: 1775289742794
+TORCS003: a92bc4681aed1ab10d698b8bcd9a412b
+User-Agent: Jakarta Commons-HttpClient/3.1
+Host: wms.toread.com.cn:18686
+Content-Length: 1695
+
+<?xml version="1.0" encoding="GBK"?>
+<L00>
+ <L0A00>BME2S</L0A00>
+ <L0A01>-128,-126,-141,-107,-126,-124,-136,-139,-125,927</L0A01>
+ <L0A02>-96,-91,-100,212</L0A02>
+ <L0A03 />
+ <L0A04>-73,-75,-73,-73,-75,-82,301</L0A04>
+ <L0A05>-92,-103,145</L0A05>
+ <L0A06>-108,-94,-92,219</L0A06>
+ <L0A07>-140,-138,-133,-138,-142,-126,-139,-146,902</L0A07>
+ <L0A08>-138,-142,-126,-139,-146,566</L0A08>
+ <L01>
+  <L02 />
+ </L01>
+ <LX01>
+  <LX0101>-57,-108,-94,-101,-94,-92,-109,-57,-124,-136,-142,-135,-141,-65,-67,-66,-57,-135,-142,-134,-57,-95,-107,-104,-102,-57,-108,-114,-108,-120,-95,-110,-103,-92,-109,-98,-104,-103,-120,-105,-90,-96,-94,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-57,-136,-57,-57,-144,-129,-126,-139,-126,-57,-136,-71,-95,-110,-103,-92,-109,-98,-104,-103,-120,-105,-90,-96,-94,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-120,-98,-93,-57,-86,-57,-64,-112,-120,-108,-114,-108,-73,-74,-120,-105,-73,-74,-120,-104,-74,-73,-64,-57,-57,-122,-135,-125,-57,-95,-110,-103,-92,-109,-98,-104,-103,-120,-105,-90,-96,-94,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-120,-98,-93,-57,-130,-135,-57,-65,-57,-140,-126,-133,-126,-124,-141,-57,-95,-110,-103,-92,-109,-98,-104,-103,-120,-105,-90,-96,-94,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-120,-98,-93,-57,-127,-139,-136,-134,-57,-108,-114,-108,-120,-107,-104,-101,-94,-120,-107,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-57,-141,-76,-57,-144,-129,-126,-139,-126,-57,-141,-76,-71,-139,-136,-133,-126,-120,-130,-125,-57,-86,-57,-64,-144,-137,-140,-122,-125,-134,-130,-135,-64,-66,-57,18748</LX0101>
+  <LX0102 />
+  <LX0103 />
+  <LX0105 />
+  <LX0108 />
+  <LX0104 />
+  <LX0106 />
+  <LX0107 />
+ </LX01>
+</L00>
+
+
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Set-Cookie: JSESSIONID=9DE4958DB320BD8E7B6340F09F2DB088; Path=/fluxWmsV3Serv/; HttpOnly
+_SRV_ENCODING: UTF-8
+RESULT: 10
+Content-Type: text/plain;charset=UTF-8
+Transfer-Encoding: chunked
+Date: Sat, 04 Apr 2026 08:02:22 GMT
+
+<?xml version="1.0" encoding="UTF-8"?>
+<ROOT-OUT>
+  <RETURN-DATA DATA-SIZE="1">
+    <DATA-ITEM>
+      <NUM>1</NUM>
+    </DATA-ITEM>
+  </RETURN-DATA>
+  <RETURN-MESSAGE>
+    <MESSAGE-ITEM>0000Get Record Success,Return 1 Records.</MESSAGE-ITEM>
+    <MESSAGE-CODE>0000</MESSAGE-CODE>
+    <MESSAGE-MESSAGE>0000Get Record Success,Return 1 Records.</MESSAGE-MESSAGE>
+    <MESSAGE-SQL />
+    <MESSAGE-TOTALCOUNT>1</MESSAGE-TOTALCOUNT>
+    <MESSAGE-PAGEINDEX>1</MESSAGE-PAGEINDEX>
+    <MESSAGE-PAGESIZE>100</MESSAGE-PAGESIZE>
+    <MESSAGE-MAINKEY />
+    <MESSAGE-ORDERBYLIST />
+  </RETURN-MESSAGE>
+</ROOT-OUT>
+
+
+POST /fluxWmsV3Serv/sqlquery.do?reqvar=query HTTP/1.1
+Content-type: text/xml; charset=UTF-8
+RCTS001: -77,-76,-74,152
+_RCP_ENCODING: GBK
+TORCS001: MzQzODJjMzUzMDJjMzQzODJjMzQzODJjMzUzMDJjMzUzNzJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzQzOTJjMzUzNTJjMzUzNTJjMzUzMzJjMzUzMDJjMzUzNjJjMzUzNzJjMzUzNTJjMzUzMTJjMzUzNzJjMzQzODJjMzQzOTJjMzUzMA==
+TORCS002: 1775289742862
+TORCS003: 25246e0f6fb2374d7fe2ea2c3fd5dca8
+User-Agent: Jakarta Commons-HttpClient/3.1
+Host: wms.toread.com.cn:18686
+Content-Length: 1695
+
+<?xml version="1.0" encoding="GBK"?>
+<L00>
+ <L0A00>BME2S</L0A00>
+ <L0A01>-128,-126,-141,-107,-126,-124,-136,-139,-125,927</L0A01>
+ <L0A02>-96,-91,-100,212</L0A02>
+ <L0A03 />
+ <L0A04>-73,-75,-73,-73,-75,-82,301</L0A04>
+ <L0A05>-92,-103,145</L0A05>
+ <L0A06>-108,-94,-92,219</L0A06>
+ <L0A07>-140,-138,-133,-138,-142,-126,-139,-146,902</L0A07>
+ <L0A08>-138,-142,-126,-139,-146,566</L0A08>
+ <L01>
+  <L02 />
+ </L01>
+ <LX01>
+  <LX0101>-57,-108,-94,-101,-94,-92,-109,-57,-124,-136,-142,-135,-141,-65,-67,-66,-57,-135,-142,-134,-57,-95,-107,-104,-102,-57,-108,-114,-108,-120,-95,-110,-103,-92,-109,-98,-104,-103,-120,-105,-90,-96,-94,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-57,-136,-57,-57,-144,-129,-126,-139,-126,-57,-136,-71,-95,-110,-103,-92,-109,-98,-104,-103,-120,-105,-90,-96,-94,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-120,-98,-93,-57,-86,-57,-64,-112,-120,-108,-114,-108,-73,-76,-120,-105,-73,-74,-120,-104,-73,-74,-64,-57,-57,-122,-135,-125,-57,-95,-110,-103,-92,-109,-98,-104,-103,-120,-105,-90,-96,-94,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-120,-98,-93,-57,-130,-135,-57,-65,-57,-140,-126,-133,-126,-124,-141,-57,-95,-110,-103,-92,-109,-98,-104,-103,-120,-105,-90,-96,-94,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-120,-98,-93,-57,-127,-139,-136,-134,-57,-108,-114,-108,-120,-107,-104,-101,-94,-120,-107,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-57,-141,-76,-57,-144,-129,-126,-139,-126,-57,-141,-76,-71,-139,-136,-133,-126,-120,-130,-125,-57,-86,-57,-64,-144,-137,-140,-122,-125,-134,-130,-135,-64,-66,-57,18750</LX0101>
+  <LX0102 />
+  <LX0103 />
+  <LX0105 />
+  <LX0108 />
+  <LX0104 />
+  <LX0106 />
+  <LX0107 />
+ </LX01>
+</L00>
+
+
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Set-Cookie: JSESSIONID=7F358A2C3E3CD4B26DE5D4BE5E2EEC6D; Path=/fluxWmsV3Serv/; HttpOnly
+_SRV_ENCODING: UTF-8
+RESULT: 10
+Content-Type: text/plain;charset=UTF-8
+Transfer-Encoding: chunked
+Date: Sat, 04 Apr 2026 08:02:22 GMT
+
+<?xml version="1.0" encoding="UTF-8"?>
+<ROOT-OUT>
+  <RETURN-DATA DATA-SIZE="1">
+    <DATA-ITEM>
+      <NUM>0</NUM>
+    </DATA-ITEM>
+  </RETURN-DATA>
+  <RETURN-MESSAGE>
+    <MESSAGE-ITEM>0000Get Record Success,Return 1 Records.</MESSAGE-ITEM>
+    <MESSAGE-CODE>0000</MESSAGE-CODE>
+    <MESSAGE-MESSAGE>0000Get Record Success,Return 1 Records.</MESSAGE-MESSAGE>
+    <MESSAGE-SQL />
+    <MESSAGE-TOTALCOUNT>1</MESSAGE-TOTALCOUNT>
+    <MESSAGE-PAGEINDEX>1</MESSAGE-PAGEINDEX>
+    <MESSAGE-PAGESIZE>100</MESSAGE-PAGESIZE>
+    <MESSAGE-MAINKEY />
+    <MESSAGE-ORDERBYLIST />
+  </RETURN-MESSAGE>
+</ROOT-OUT>
+
+
+POST /fluxWmsV3Serv/sqlquery.do?reqvar=query HTTP/1.1
+Content-type: text/xml; charset=UTF-8
+RCTS001: -77,-76,-74,152
+_RCP_ENCODING: GBK
+TORCS001: MzQzODJjMzUzMDJjMzQzODJjMzQzODJjMzUzMDJjMzUzNzJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzQzOTJjMzUzNTJjMzUzNTJjMzUzMzJjMzUzMDJjMzUzNjJjMzUzNzJjMzUzNTJjMzUzMTJjMzUzNzJjMzQzODJjMzQzOTJjMzUzMA==
+TORCS002: 1775289742915
+TORCS003: af9838a3a0d14a879e9e18599124b790
+User-Agent: Jakarta Commons-HttpClient/3.1
+Host: wms.toread.com.cn:18686
+Content-Length: 1695
+
+<?xml version="1.0" encoding="GBK"?>
+<L00>
+ <L0A00>BME2S</L0A00>
+ <L0A01>-128,-126,-141,-107,-126,-124,-136,-139,-125,927</L0A01>
+ <L0A02>-96,-91,-100,212</L0A02>
+ <L0A03 />
+ <L0A04>-73,-75,-73,-73,-75,-82,301</L0A04>
+ <L0A05>-92,-103,145</L0A05>
+ <L0A06>-108,-94,-92,219</L0A06>
+ <L0A07>-140,-138,-133,-138,-142,-126,-139,-146,902</L0A07>
+ <L0A08>-138,-142,-126,-139,-146,566</L0A08>
+ <L01>
+  <L02 />
+ </L01>
+ <LX01>
+  <LX0101>-57,-108,-94,-101,-94,-92,-109,-57,-124,-136,-142,-135,-141,-65,-67,-66,-57,-135,-142,-134,-57,-95,-107,-104,-102,-57,-108,-114,-108,-120,-95,-110,-103,-92,-109,-98,-104,-103,-120,-105,-90,-96,-94,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-57,-136,-57,-57,-144,-129,-126,-139,-126,-57,-136,-71,-95,-110,-103,-92,-109,-98,-104,-103,-120,-105,-90,-96,-94,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-120,-98,-93,-57,-86,-57,-64,-112,-120,-108,-114,-108,-73,-75,-120,-105,-73,-74,-120,-104,-73,-74,-64,-57,-57,-122,-135,-125,-57,-95,-110,-103,-92,-109,-98,-104,-103,-120,-105,-90,-96,-94,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-120,-98,-93,-57,-130,-135,-57,-65,-57,-140,-126,-133,-126,-124,-141,-57,-95,-110,-103,-92,-109,-98,-104,-103,-120,-105,-90,-96,-94,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-120,-98,-93,-57,-127,-139,-136,-134,-57,-108,-114,-108,-120,-107,-104,-101,-94,-120,-107,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-57,-141,-76,-57,-144,-129,-126,-139,-126,-57,-141,-76,-71,-139,-136,-133,-126,-120,-130,-125,-57,-86,-57,-64,-144,-137,-140,-122,-125,-134,-130,-135,-64,-66,-57,18749</LX0101>
+  <LX0102 />
+  <LX0103 />
+  <LX0105 />
+  <LX0108 />
+  <LX0104 />
+  <LX0106 />
+  <LX0107 />
+ </LX01>
+</L00>
+
+
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Set-Cookie: JSESSIONID=3BB88DF7CB0D9C5315CB712F5C3A0056; Path=/fluxWmsV3Serv/; HttpOnly
+_SRV_ENCODING: UTF-8
+RESULT: 10
+Content-Type: text/plain;charset=UTF-8
+Transfer-Encoding: chunked
+Date: Sat, 04 Apr 2026 08:02:22 GMT
+
+<?xml version="1.0" encoding="UTF-8"?>
+<ROOT-OUT>
+  <RETURN-DATA DATA-SIZE="1">
+    <DATA-ITEM>
+      <NUM>1</NUM>
+    </DATA-ITEM>
+  </RETURN-DATA>
+  <RETURN-MESSAGE>
+    <MESSAGE-ITEM>0000Get Record Success,Return 1 Records.</MESSAGE-ITEM>
+    <MESSAGE-CODE>0000</MESSAGE-CODE>
+    <MESSAGE-MESSAGE>0000Get Record Success,Return 1 Records.</MESSAGE-MESSAGE>
+    <MESSAGE-SQL />
+    <MESSAGE-TOTALCOUNT>1</MESSAGE-TOTALCOUNT>
+    <MESSAGE-PAGEINDEX>1</MESSAGE-PAGEINDEX>
+    <MESSAGE-PAGESIZE>100</MESSAGE-PAGESIZE>
+    <MESSAGE-MAINKEY />
+    <MESSAGE-ORDERBYLIST />
+  </RETURN-MESSAGE>
+</ROOT-OUT>
+
+
+POST /fluxWmsV3Serv/common.do?reqvar=getMaxWHNum HTTP/1.1
+Content-type: text/xml; charset=UTF-8
+RCTS001: -77,-76,-74,152
+_RCP_ENCODING: GBK
+TORCS001: MzQzODJjMzUzMDJjMzQzODJjMzQzODJjMzUzMDJjMzUzNzJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzQzOTJjMzUzNTJjMzUzNTJjMzUzMzJjMzUzMDJjMzUzNjJjMzUzNzJjMzUzNTJjMzUzMTJjMzUzNzJjMzQzODJjMzQzOTJjMzUzMA==
+TORCS002: 1775289744055
+TORCS003: 105e6d75a65f66e80f9431f4fb5b373d
+User-Agent: Jakarta Commons-HttpClient/3.1
+Host: wms.toread.com.cn:18686
+Content-Length: 1107
+
+<?xml version="1.0" encoding="GBK"?>
+<L00>
+ <L0A00>BME1O</L0A00>
+ <L0A01>-126,-145,-124,-142,-141,-126,-108,-138,-133,958</L0A01>
+ <L0A02>-96,-91,-100,212</L0A02>
+ <L0A03 />
+ <L0A04>-73,-75,-73,-73,-75,-82,301</L0A04>
+ <L0A05>-92,-103,145</L0A05>
+ <L0A06>-108,-94,-92,219</L0A06>
+ <L0A07>-124,-136,-134,-134,-136,-135,649</L0A07>
+ <L0A08>-128,-126,-141,-102,-122,-145,-112,-97,-103,-142,-134,1077</L0A08>
+ <L01>
+  <L02 L02A03="MAP" L02A05="-120,-134,-122,-130,-135,-120,-134,-122,-137,-120,1024" L02A06="-73,-69,-100,-94,-114,-92,-104,-101,-110,-102,-103,-108,-69,-101,-104,-96,-98,-103,-112,-90,-107,-94,-97,-104,-110,-108,-94,-98,-93,-69,-104,-105,-94,-107,-90,-109,-98,-104,-103,-95,-101,-90,-96,-95,-104,-107,-108,-94,-107,-111,-94,-107,-69,-109,-90,-91,-101,-94,-103,-90,-102,-94,-69,-90,-110,-109,-104,-107,-104,-112,5138">
+   <CF1 />
+   <CF2>-109,-99,-103,-93,-92,-112,-102,-108,618</CF2>
+   <CF3 />
+   <CF4 />
+   <CF5 />
+  </L02>
+ </L01>
+ <LX01>
+  <LX0101 />
+  <LX0102 />
+  <LX0103 />
+  <LX0105 />
+  <LX0108 />
+  <LX0104 />
+  <LX0106 />
+  <LX0107 />
+ </LX01>
+</L00>
+
+
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Set-Cookie: JSESSIONID=5E329C9A00D6359191E4E3E07DC7784A; Path=/fluxWmsV3Serv/; HttpOnly
+_SRV_ENCODING: UTF-8
+RESULT: 0000
+Content-Type: text/plain;charset=UTF-8
+Transfer-Encoding: chunked
+Date: Sat, 04 Apr 2026 08:02:23 GMT
+
+<?xml version="1.0" encoding="UTF-8"?>
+<ROOT-OUT>
+  <RETURN-DATA>
+    <DATA-ITEM />
+  </RETURN-DATA>
+  <RETURN-MESSAGE>
+    <MESSAGE-ITEM>000013,15</MESSAGE-ITEM>
+  </RETURN-MESSAGE>
+</ROOT-OUT>
+
+
+POST /fluxWmsV3Serv/common.do?reqvar=getCustomizedClientID HTTP/1.1
+Content-type: text/xml; charset=UTF-8
+RCTS001: -77,-76,-74,152
+_RCP_ENCODING: GBK
+TORCS001: MzQzODJjMzUzMDJjMzQzODJjMzQzODJjMzUzMDJjMzUzNzJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzQzOTJjMzUzNTJjMzUzNTJjMzUzMzJjMzUzMDJjMzUzNjJjMzUzNzJjMzUzNTJjMzUzMTJjMzUzNzJjMzQzODJjMzQzOTJjMzUzMA==
+TORCS002: 1775289744111
+TORCS003: 738798cb38e3330176726d8f546feebf
+User-Agent: Jakarta Commons-HttpClient/3.1
+Host: wms.toread.com.cn:18686
+Content-Length: 1156
+
+<?xml version="1.0" encoding="GBK"?>
+<L00>
+ <L0A00>BME1O</L0A00>
+ <L0A01>-126,-145,-124,-142,-141,-126,-108,-138,-133,958</L0A01>
+ <L0A02>-96,-91,-100,212</L0A02>
+ <L0A03 />
+ <L0A04>-73,-75,-73,-73,-75,-82,301</L0A04>
+ <L0A05>-92,-103,145</L0A05>
+ <L0A06>-112,-102,-108,247</L0A06>
+ <L0A07>-124,-136,-134,-134,-136,-135,649</L0A07>
+ <L0A08>-128,-126,-141,-92,-142,-140,-141,-136,-134,-130,-147,-126,-125,-92,-133,-130,-126,-135,-141,-98,-93,2131</L0A08>
+ <L01>
+  <L02 L02A03="MAP" L02A05="-120,-134,-122,-130,-135,-120,-134,-122,-137,-120,1024" L02A06="-73,-69,-100,-94,-114,-92,-104,-101,-110,-102,-103,-108,-69,-101,-104,-96,-98,-103,-112,-90,-107,-94,-97,-104,-110,-108,-94,-98,-93,-69,-104,-105,-94,-107,-90,-109,-98,-104,-103,-95,-101,-90,-96,-95,-104,-107,-108,-94,-107,-111,-94,-107,-69,-109,-90,-91,-101,-94,-103,-90,-102,-94,-69,-90,-110,-109,-104,-107,-104,-112,5138">
+   <CF1 />
+   <CF2>-109,-99,-103,-93,-92,-112,-102,-108,618</CF2>
+   <CF3 />
+   <CF4 />
+   <CF5 />
+  </L02>
+ </L01>
+ <LX01>
+  <LX0101 />
+  <LX0102 />
+  <LX0103 />
+  <LX0105 />
+  <LX0108 />
+  <LX0104 />
+  <LX0106 />
+  <LX0107 />
+ </LX01>
+</L00>
+
+
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Set-Cookie: JSESSIONID=81AC8274A7D96443C4F15F4183C08D02; Path=/fluxWmsV3Serv/; HttpOnly
+_SRV_ENCODING: UTF-8
+Content-Type: text/plain;charset=UTF-8
+Transfer-Encoding: chunked
+Date: Sat, 04 Apr 2026 08:02:23 GMT
+
+<?xml version="1.0" encoding="UTF-8"?>
+<ROOT-OUT>
+  <RETURN-DATA>
+    <DATA-ITEM />
+  </RETURN-DATA>
+  <RETURN-MESSAGE>
+    <MESSAGE-ITEM>0000</MESSAGE-ITEM>
+  </RETURN-MESSAGE>
+</ROOT-OUT>
+
+
+POST /fluxWmsV3Serv/common.do?reqvar=getAttachmentsUploadDir HTTP/1.1
+Content-type: text/xml; charset=UTF-8
+RCTS001: -77,-76,-74,152
+_RCP_ENCODING: GBK
+TORCS001: MzQzODJjMzUzMDJjMzQzODJjMzQzODJjMzUzMDJjMzUzNzJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzQzOTJjMzUzNTJjMzUzNTJjMzUzMzJjMzUzMDJjMzUzNjJjMzUzNzJjMzUzNTJjMzUzMTJjMzUzNzJjMzQzODJjMzQzOTJjMzUzMA==
+TORCS002: 1775289744155
+TORCS003: 5ee889d797f179825fc94fd74d4b05cf
+User-Agent: Jakarta Commons-HttpClient/3.1
+Host: wms.toread.com.cn:18686
+Content-Length: 1168
+
+<?xml version="1.0" encoding="GBK"?>
+<L00>
+ <L0A00>BME1O</L0A00>
+ <L0A01>-126,-145,-124,-142,-141,-126,-108,-138,-133,958</L0A01>
+ <L0A02>-96,-91,-100,212</L0A02>
+ <L0A03 />
+ <L0A04>-73,-75,-73,-73,-75,-82,301</L0A04>
+ <L0A05>-92,-103,145</L0A05>
+ <L0A06>-112,-102,-108,247</L0A06>
+ <L0A07>-124,-136,-134,-134,-136,-135,649</L0A07>
+ <L0A08>-128,-126,-141,-90,-141,-141,-122,-124,-129,-134,-126,-135,-141,-140,-110,-137,-133,-136,-122,-125,-93,-130,-139,2368</L0A08>
+ <L01>
+  <L02 L02A03="MAP" L02A05="-120,-134,-122,-130,-135,-120,-134,-122,-137,-120,1024" L02A06="-73,-69,-100,-94,-114,-92,-104,-101,-110,-102,-103,-108,-69,-101,-104,-96,-98,-103,-112,-90,-107,-94,-97,-104,-110,-108,-94,-98,-93,-69,-104,-105,-94,-107,-90,-109,-98,-104,-103,-95,-101,-90,-96,-95,-104,-107,-108,-94,-107,-111,-94,-107,-69,-109,-90,-91,-101,-94,-103,-90,-102,-94,-69,-90,-110,-109,-104,-107,-104,-112,5138">
+   <CF1 />
+   <CF2>-109,-99,-103,-93,-92,-112,-102,-108,618</CF2>
+   <CF3 />
+   <CF4 />
+   <CF5 />
+  </L02>
+ </L01>
+ <LX01>
+  <LX0101 />
+  <LX0102 />
+  <LX0103 />
+  <LX0105 />
+  <LX0108 />
+  <LX0104 />
+  <LX0106 />
+  <LX0107 />
+ </LX01>
+</L00>
+
+
+HTTP/1.1 500 Internal Server Error
+Server: Apache-Coyote/1.1
+Set-Cookie: JSESSIONID=86B5D90F8AC85853AB41C6FF4FB40170; Path=/fluxWmsV3Serv/; HttpOnly
+Content-Type: text/html;charset=utf-8
+Content-Length: 1207
+Date: Sat, 04 Apr 2026 08:02:23 GMT
+Connection: close
+
+<html><head><title>Apache Tomcat/7.0.26 - Error report</title><style><!--H1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} H2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} H3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} BODY {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} B {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} P {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;}A {color : black;}A.name {color : black;}HR {color : #525D76;}--></style> </head><body><h1>HTTP Status 500 - Action[/common] does not contain method named getAttachmentsUploadDir</h1><HR size="1" noshade="noshade"><p><b>type</b> Status report</p><p><b>message</b> <u>Action[/common] does not contain method named getAttachmentsUploadDir</u></p><p><b>description</b> <u>The server encountered an internal error (Action[/common] does not contain method named getAttachmentsUploadDir) that prevented it from fulfilling this request.</u></p><HR size="1" noshade="noshade"><h3>Apache Tomcat/7.0.26</h3></body></html>
+
+2
+POST /fluxWmsV3Serv/sqlquery.do?reqvar=updateUserLoginInfo HTTP/1.1
+Content-type: text/xml; charset=UTF-8
+RCTS001: -77,-76,-74,152
+_RCP_ENCODING: GBK
+TORCS001: MzQzODJjMzUzMDJjMzQzODJjMzQzODJjMzUzMDJjMzUzNzJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzQzOTJjMzUzNTJjMzUzNTJjMzUzMzJjMzUzMDJjMzUzNjJjMzUzNzJjMzUzNTJjMzUzMTJjMzUzNzJjMzQzODJjMzQzOTJjMzUzMA==
+TORCS002: 1775290267636
+TORCS003: f752f12a1dd04049936ba83f0afefad7
+User-Agent: Jakarta Commons-HttpClient/3.1
+Host: wms.toread.com.cn:18686
+Content-Length: 1033
+
+<?xml version="1.0" encoding="GBK"?>
+<L00>
+ <L0A00>BME1O</L0A00>
+ <L0A01>-126,-145,-124,-142,-141,-126,-108,-138,-133,958</L0A01>
+ <L0A02>-96,-91,-100,212</L0A02>
+ <L0A03 />
+ <L0A04>-73,-75,-73,-73,-75,-82,301</L0A04>
+ <L0A05>-92,-103,145</L0A05>
+ <L0A06>-108,-94,-92,219</L0A06>
+ <L0A07>-140,-138,-133,-138,-142,-126,-139,-146,902</L0A07>
+ <L0A08>-142,-137,-125,-122,-141,-126,-110,-140,-126,-139,-101,-136,-128,-130,-135,-98,-135,-127,-136,1959</L0A08>
+ <L01>
+  <L02 L02A03="MAP" L02A05="-120,-134,-122,-130,-135,-120,-134,-122,-137,-120,1024" L02A06="-73,-69,-104,-105,-107,-120,-109,-114,-105,-69,-101,-104,-96,-98,-103,-98,-93,-69,-110,-108,-94,-107,-98,-93,1747">
+   <CF1>-94,69</CF1>
+   <CF2>-75,-73,-75,-79,-70,-73,-77,-70,-73,-77,-57,-74,-79,-83,-73,-75,-83,-75,-78,-120,-73,-75,-73,-73,-75,-82,1340</CF2>
+   <CF3>-73,-75,-73,-73,-75,-82,301</CF3>
+  </L02>
+ </L01>
+ <LX01>
+  <LX0101 />
+  <LX0102 />
+  <LX0103 />
+  <LX0105 />
+  <LX0108 />
+  <LX0104 />
+  <LX0106 />
+  <LX0107 />
+ </LX01>
+</L00>
+
+
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Set-Cookie: JSESSIONID=65F97401744E1261316A75CC1C65B75C; Path=/fluxWmsV3Serv/; HttpOnly
+_SRV_ENCODING: UTF-8
+RESULT: 0000
+Content-Type: text/plain;charset=UTF-8
+Transfer-Encoding: chunked
+Date: Sat, 04 Apr 2026 08:11:06 GMT
+
+<?xml version="1.0" encoding="UTF-8"?>
+<ROOT-OUT>
+  <RETURN-DATA>
+    <DATA-ITEM />
+  </RETURN-DATA>
+  <RETURN-MESSAGE>
+    <MESSAGE-ITEM>0000........................//2026-04-04 16:02:25_020029</MESSAGE-ITEM>
+  </RETURN-MESSAGE>
+</ROOT-OUT>
+
+3
+POST /fluxWmsV3Serv/common.do?reqvar=getWMSes HTTP/1.1
+Content-type: application/x-www-form-urlencoded; charset=UTF-8
+RCTS001: -77,-76,-74,152
+RCTS011: -73,-75,-73,-73,-75,-82,301
+RCTS021: -114,89
+User-Agent: Jakarta Commons-HttpClient/3.1
+Host: wms.toread.com.cn:18686
+Content-Length: 0
+
+
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Set-Cookie: JSESSIONID=8C991146C12280EBC72807A9B40BFFF5; Path=/fluxWmsV3Serv/; HttpOnly
+file_encoding: UTF-8
+Content-Type: text/html
+Content-Length: 26
+Date: Sat, 04 Apr 2026 08:14:13 GMT
+
+V01TLT5XTVMsTkRDV01TOw==
+
+POST /fluxWmsV3Serv/common.do?reqvar=getWMSesBizWh HTTP/1.1
+Content-type: application/x-www-form-urlencoded; charset=UTF-8
+RCTS001: -77,-76,-74,152
+RCTS011: -73,-75,-73,-73,-75,-82,301
+RCTS013: -112,-102,-108,247
+RCTS022: -114,89
+RCTS021: -114,89
+User-Agent: Jakarta Commons-HttpClient/3.1
+Host: wms.toread.com.cn:18686
+Content-Length: 0
+
+
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Set-Cookie: JSESSIONID=1927F4C27944372C103686516A66DB91; Path=/fluxWmsV3Serv/; HttpOnly
+file_encoding: UTF-8
+Content-Type: text/html
+Content-Length: 346
+Date: Sat, 04 Apr 2026 08:14:13 GMT
+
+SEJXTVMtPua1t+mTguS7kztKREZXTVMtPumHkeS4nOaWueS7kztKSldNUy0+5pmL5rGf5LuTO0tK
+V01TLT7lpKnmtKUy5Y+35LuT5bqTO1FEV01TLT7pnZLlspvku5M7U0hXTVMtPuS4iua1t+S7kztT
+Wk5FV1dNUy0+6IuP5bee5LuTO1RIV01TLT7lpKnmtKXpgIDotKfkuJPnlKjku5M7VEpORENXTVMt
+PuWkqea0peS7kztYQldNUy0+6KW/5a6J5LuTO1hMWS0+6IGU6JClO1pUV01TLT7kuK3lj7B3bXPm
+tYvor5Xku5M7X0RlZmF1bHRaR18tPjk7
+
+POST /fluxWmsV3Serv/sqlquery.do?reqvar=querySystemUserInfo HTTP/1.1
+Content-type: application/x-www-form-urlencoded; charset=UTF-8
+User-Agent: Jakarta Commons-HttpClient/3.1
+Host: wms.toread.com.cn:18686
+Content-Length: 275
+
+RCTS001=-77%2C-76%2C-74%2C152&RCTS002=-73%2C-75%2C-73%2C-73%2C-75%2C-82%2C301&RCTS003=-102%2C-109%2C-94%2C-147%2C-101%2C-93%2C-106%2C-77%2C-101%2C-93%2C-110%2C-144%2C-101%2C-93%2C-106%2C-77%2C-101%2C-93%2C-106%2C-77%2C-101%2C-93%2C-110%2C-144%2C-101%2C-93%2C-110%2C-76%2C2159
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Set-Cookie: JSESSIONID=16711EEB1B6D5C836F6ADF233313E4AF; Path=/fluxWmsV3Serv/; HttpOnly
+TORCH001: MzQzODJjMzUzMDJjMzQzODJjMzQzODJjMzUzMDJjMzUzNzJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzQzOTJjMzUzNTJjMzUzNTJjMzUzMzJjMzUzMDJjMzUzNzJjMzQzODJjMzUzMjJjMzUzMzJjMzUzNzJjMzQzODJjMzQzODJjMzQzOQ==
+TORCH004: -74,-80,-80,-78,-75,-82,-73,-77,-78,-82,-73,-73,-74,674
+TORCH005: -74,-79,-80,-74,-74,-94,-94,-91,-74,-91,-79,-93,-78,-92,-81,-76,-79,-95,-79,-90,-93,-95,-75,-76,-76,-76,-74,-76,-94,-77,-90,-95,1864
+file_encoding: UTF-8
+Content-Type: text/html
+Content-Length: 264
+Date: Sat, 04 Apr 2026 08:14:18 GMT
+
+IyMjIzAyMDAyOSMjIyPmtYvor5XotKblj7cjIyMjNDk0ZDIwNTZjMmU3NWViMjI4ZTIzYjkwMzgy
+YzNhNjYjIyMjWSMjIyM3MjU2NjMzNiMjIyN3cHNhZG1pbiMjIyN3cHNhZG1pbiMjIyNZIyMjIzkj
+IyMjIyMjIyMjIyNudWxsIyMjI251bGwjIyMjbnVsbCMjIyM1IyMjIzUwMDAjIyMjTiMjIyNOIyMj
+IyMjIyMwIyMjIzAjIyMjTiMjIyM=
+
+POST /fluxWmsV3Serv/download.do?reqvar=checkUpdateV3 HTTP/1.1
+Plugin-Number: 20
+Plugin-1-id: 100
+Plugin-1-name: com.ibm.common.abc
+Plugin-1-version: 3.0.4.5
+Plugin-2-id: 200
+Plugin-2-name: com.ibm.rcp.platform
+Plugin-2-version: 3.0.3.5
+Plugin-3-id: 300
+Plugin-3-name: com.flux.wms.lang
+Plugin-3-version: 431.114
+Plugin-4-id: 350
+Plugin-4-name: com.flux.wms.common
+Plugin-4-version: 432.241
+Plugin-5-id: 380
+Plugin-5-name: com.flux.wms.print
+Plugin-5-version: 431.262
+Plugin-6-id: 400
+Plugin-6-name: com.flux.wms.base
+Plugin-6-version: 431.1010
+Plugin-7-id: 500
+Plugin-7-name: com.flux.wms.alert
+Plugin-7-version: 431.102
+Plugin-8-id: 550
+Plugin-8-name: com.flux.wms.billing
+Plugin-8-version: 431.109
+Plugin-9-id: 600
+Plugin-9-name: com.flux.wms.inbound
+Plugin-9-version: 431.122
+Plugin-10-id: 650
+Plugin-10-name: com.flux.wms.kpi
+Plugin-10-version: 431.108
+Plugin-11-id: 700
+Plugin-11-name: com.flux.wms.report
+Plugin-11-version: 431.109
+Plugin-12-id: 750
+Plugin-12-name: com.flux.wms.rule
+Plugin-12-version: 431.261
+Plugin-13-id: 780
+Plugin-13-name: com.flux.wms.storage
+Plugin-13-version: 431.118
+Plugin-14-id: 790
+Plugin-14-name: com.flux.wms.summeryQuery
+Plugin-14-version: 431.102
+Plugin-15-id: 800
+Plugin-15-name: com.flux.wms.task
+Plugin-15-version: 431.109
+Plugin-16-id: 850
+Plugin-16-name: com.flux.wms.outbound
+Plugin-16-version: 431.261
+Plugin-17-id: 880
+Plugin-17-name: com.flux.wms.ota
+Plugin-17-version: 431.108
+Plugin-18-id: 885
+Plugin-18-name: com.flux.wms.otb
+Plugin-18-version: 431.109
+Plugin-19-id: 890
+Plugin-19-name: com.flux.wms.otc
+Plugin-19-version: 431.102
+Plugin-20-id: 900
+Plugin-20-name: com.flux.wms.version
+Plugin-20-version: V4R3M1.109
+User-Agent: Jakarta Commons-HttpClient/3.1
+Host: wms.toread.com.cn:18686
+Content-Length: 0
+
+
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Set-Cookie: JSESSIONID=C886A56753E34A7D97B25E6ACDBE863B; Path=/fluxWmsV3Serv/; HttpOnly
+Plugin-1-serverVersion: 3.0.4.5
+Plugin-1-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/100-com.ibm.common.abc.update.zip
+Plugin-2-serverVersion: 3.0.3.5
+Plugin-2-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/200-com.ibm.rcp.platform.update.zip
+Plugin-3-serverVersion: 431.114
+Plugin-3-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/300-com.flux.wms.lang.update.zip
+Plugin-4-serverVersion: 432.241
+Plugin-4-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/350-com.flux.wms.common.update.zip
+Plugin-5-serverVersion: 431.264
+Plugin-5-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/380-com.flux.wms.print.update.zip
+Plugin-6-serverVersion: 431.1010
+Plugin-6-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/400-com.flux.wms.base.update.zip
+Plugin-7-serverVersion: 431.102
+Plugin-7-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/500-com.flux.wms.alert.update.zip
+Plugin-8-serverVersion: 431.109
+Plugin-8-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/550-com.flux.wms.billing.update.zip
+Plugin-9-serverVersion: 431.122
+Plugin-9-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/600-com.flux.wms.inbound.update.zip
+Plugin-10-serverVersion: 431.108
+Plugin-10-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/650-com.flux.wms.kpi.update.zip
+Plugin-11-serverVersion: 431.109
+Plugin-11-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/700-com.flux.wms.report.update.zip
+Plugin-12-serverVersion: 431.261
+Plugin-12-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/750-com.flux.wms.rule.update.zip
+Plugin-13-serverVersion: 431.119
+Plugin-13-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/780-com.flux.wms.storage.update.zip
+Plugin-14-serverVersion: 431.102
+Plugin-14-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/790-com.flux.wms.summeryQuery.update.zip
+Plugin-15-serverVersion: 431.109
+Plugin-15-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/800-com.flux.wms.task.update.zip
+Plugin-16-serverVersion: 431.261
+Plugin-16-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/850-com.flux.wms.outbound.update.zip
+Plugin-17-serverVersion: 431.108
+Plugin-17-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/880-com.flux.wms.ota.update.zip
+Plugin-18-serverVersion: 431.109
+Plugin-18-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/885-com.flux.wms.otb.update.zip
+Plugin-19-serverVersion: 431.102
+Plugin-19-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/890-com.flux.wms.otc.update.zip
+Plugin-20-serverVersion: V4R3M1.109
+Plugin-20-updateUrl: /fluxWmsV3Serv//ClientApplication/v3Plugins/900-com.flux.wms.version.update.zip
+Plugin-MustUpdate: N
+Content-Type: text/html
+Content-Length: 0
+Date: Sat, 04 Apr 2026 08:14:18 GMT
+
+
+POST /fluxWmsV3Serv/sqlquery.do?reqvar=query HTTP/1.1
+Content-type: text/xml; charset=UTF-8
+RCTS001: -77,-76,-74,152
+_RCP_ENCODING: GBK
+TORCS001: MzQzODJjMzUzMDJjMzQzODJjMzQzODJjMzUzMDJjMzUzNzJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzQzOTJjMzUzNTJjMzUzNTJjMzUzMzJjMzUzMDJjMzUzNzJjMzQzODJjMzUzMjJjMzUzMzJjMzUzNzJjMzQzODJjMzQzODJjMzQzOQ==
+TORCS002: 1775290462487
+TORCS003: 6e0c92fbdcb2641bf25991ce0007f72d
+User-Agent: Jakarta Commons-HttpClient/3.1
+Host: wms.toread.com.cn:18686
+Content-Length: 2058
+
+<?xml version="1.0" encoding="GBK"?>
+<L00>
+ <L0A00>BME2S</L0A00>
+ <L0A01>-128,-126,-141,-107,-126,-124,-136,-139,-125,927</L0A01>
+ <L0A02>-96,-91,-100,212</L0A02>
+ <L0A03 />
+ <L0A04>-73,-75,-73,-73,-75,-82,301</L0A04>
+ <L0A05>-92,-103,145</L0A05>
+ <L0A06>-108,-94,-92,219</L0A06>
+ <L0A07>-140,-138,-133,-138,-142,-126,-139,-146,902</L0A07>
+ <L0A08>-138,-142,-126,-139,-146,566</L0A08>
+ <L01>
+  <L02 />
+ </L01>
+ <LX01>
+  <LX0101>-108,-94,-101,-94,-92,-109,-57,-95,-110,-103,-92,-109,-98,-104,-103,-120,-98,-93,-69,-105,-90,-107,-94,-103,-109,-120,-95,-110,-103,-92,-109,-98,-104,-103,-120,-98,-93,-69,-95,-110,-103,-92,-109,-98,-104,-103,-120,-103,-90,-102,-94,-69,-95,-110,-103,-92,-109,-98,-104,-103,-120,-103,-90,-102,-94,-120,-94,-69,-95,-110,-103,-92,-109,-98,-104,-103,-120,-95,-104,-107,-102,-103,-90,-102,-94,-57,-95,-107,-104,-102,-57,-108,-114,-108,-120,-95,-110,-103,-92,-109,-98,-104,-103,-57,-144,-129,-126,-139,-126,-57,-108,-110,-91,-108,-114,-108,-109,-94,-102,-120,-109,-114,-105,-94,-57,-86,-57,-64,-112,-64,-57,-122,-135,-125,-57,-90,-92,-109,-98,-111,-94,-120,-95,-101,-90,-96,-57,-86,-57,-64,-114,-64,-57,-122,-135,-125,-57,-105,-90,-107,-94,-103,-109,-120,-95,-110,-103,-92,-109,-98,-104,-103,-120,-98,-93,-57,-86,-57,-64,-73,-64,-57,-122,-135,-125,-57,-95,-110,-103,-92,-109,-98,-104,-103,-120,-98,-93,-57,-130,-135,-57,-65,-57,-140,-126,-133,-126,-124,-141,-57,-95,-110,-103,-92,-109,-98,-104,-103,-120,-98,-93,-57,-127,-139,-136,-134,-57,-108,-114,-108,-120,-107,-104,-101,-94,-120,-107,-120,-95,-110,-103,-92,-109,-98,-104,-103,-57,-141,-76,-57,-144,-129,-126,-139,-126,-57,-141,-76,-71,-139,-136,-133,-126,-120,-130,-125,-57,-86,-57,-64,-144,-137,-140,-122,-125,-134,-130,-135,-64,-66,-57,-136,-139,-125,-126,-139,-57,-123,-146,-57,-105,-90,-107,-94,-103,-109,-120,-95,-110,-103,-92,-109,-98,-104,-103,-120,-98,-93,-69,-108,-97,-104,-112,-120,-108,-94,-106,-110,-94,-103,-92,-94,-57,24596</LX0101>
+  <LX0102 />
+  <LX0103 />
+  <LX0105 />
+  <LX0108 />
+  <LX0104 />
+  <LX0106 />
+  <LX0107 />
+ </LX01>
+</L00>
+
+
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Set-Cookie: JSESSIONID=4F9A64B01B87FDDF0DBAA88DCA87BA97; Path=/fluxWmsV3Serv/; HttpOnly
+_SRV_ENCODING: UTF-8
+RESULT: 10
+Content-Type: text/plain;charset=UTF-8
+Transfer-Encoding: chunked
+Date: Sat, 04 Apr 2026 08:14:22 GMT
+
+<?xml version="1.0" encoding="UTF-8"?>
+<ROOT-OUT>
+  <RETURN-DATA DATA-SIZE="15">
+    <DATA-ITEM>
+      <FUNCTION_ID>W_BAS00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>............</FUNCTION_NAME>
+      <FUNCTION_NAME_E>SETUP</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_RUL00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>............</FUNCTION_NAME>
+      <FUNCTION_NAME_E>RULES</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_INB00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>............</FUNCTION_NAME>
+      <FUNCTION_NAME_E>INBOUND</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_STO00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>............</FUNCTION_NAME>
+      <FUNCTION_NAME_E>INVENTORY</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_OTB00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>............</FUNCTION_NAME>
+      <FUNCTION_NAME_E>OUTBOUND</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_TAS00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>............</FUNCTION_NAME>
+      <FUNCTION_NAME_E>TASKS</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_BIL00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>......</FUNCTION_NAME>
+      <FUNCTION_NAME_E>Billing</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_ALT00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>......</FUNCTION_NAME>
+      <FUNCTION_NAME_E>Alert</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_KPI00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>KPI</FUNCTION_NAME>
+      <FUNCTION_NAME_E>KPI</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_REP00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>......</FUNCTION_NAME>
+      <FUNCTION_NAME_E>REPORT</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_DCK00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>............</FUNCTION_NAME>
+      <FUNCTION_NAME_E>Dock Management</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_VAS00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>............</FUNCTION_NAME>
+      <FUNCTION_NAME_E>Value Added Service</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_EXP00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>............</FUNCTION_NAME>
+      <FUNCTION_NAME_E>Exception Handling</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_UAS00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>............</FUNCTION_NAME>
+      <FUNCTION_NAME_E>Industry Plugin</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+    <DATA-ITEM>
+      <FUNCTION_ID>W_RES00</FUNCTION_ID>
+      <PARENT_FUNCTION_ID>0</PARENT_FUNCTION_ID>
+      <FUNCTION_NAME>............</FUNCTION_NAME>
+      <FUNCTION_NAME_E>Resource Management</FUNCTION_NAME_E>
+      <FUNCTION_FORMNAME />
+    </DATA-ITEM>
+  </RETURN-DATA>
+  <RETURN-MESSAGE>
+    <MESSAGE-ITEM>0000Get Record Success,Return 15 Records.</MESSAGE-ITEM>
+    <MESSAGE-CODE>0000</MESSAGE-CODE>
+    <MESSAGE-MESSAGE>0000Get Record Success,Return 15 Records.</MESSAGE-MESSAGE>
+    <MESSAGE-SQL />
+    <MESSAGE-TOTALCOUNT>15</MESSAGE-TOTALCOUNT>
+    <MESSAGE-PAGEINDEX>1</MESSAGE-PAGEINDEX>
+    <MESSAGE-PAGESIZE>100</MESSAGE-PAGESIZE>
+    <MESSAGE-MAINKEY />
+    <MESSAGE-ORDERBYLIST />
+  </RETURN-MESSAGE>
+</ROOT-OUT>
+
+
+POST /fluxWmsV3Serv/sqlquery.do?reqvar=query HTTP/1.1
+Content-type: text/xml; charset=UTF-8
+RCTS001: -77,-76,-74,152
+_RCP_ENCODING: GBK
+TORCS001: MzQzODJjMzUzMDJjMzQzODJjMzQzODJjMzUzMDJjMzUzNzJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzQzOTJjMzUzNTJjMzUzNTJjMzUzMzJjMzUzMDJjMzUzNzJjMzQzODJjMzUzMjJjMzUzMzJjMzUzNzJjMzQzODJjMzQzODJjMzQzOQ==
+TORCS002: 1775290462548
+TORCS003: 0d7a9f63bbf292cf2c77a4f44e0be9ab
+User-Agent: Jakarta Commons-HttpClient/3.1
+Host: wms.toread.com.cn:18686
+Content-Length: 1695
+
+<?xml version="1.0" encoding="GBK"?>
+<L00>
+ <L0A00>BME2S</L0A00>
+ <L0A01>-128,-126,-141,-107,-126,-124,-136,-139,-125,927</L0A01>
+ <L0A02>-96,-91,-100,212</L0A02>
+ <L0A03 />
+ <L0A04>-73,-75,-73,-73,-75,-82,301</L0A04>
+ <L0A05>-92,-103,145</L0A05>
+ <L0A06>-108,-94,-92,219</L0A06>
+ <L0A07>-140,-138,-133,-138,-142,-126,-139,-146,902</L0A07>
+ <L0A08>-138,-142,-126,-139,-146,566</L0A08>
+ <L01>
+  <L02 />
+ </L01>
+ <LX01>
+  <LX0101>-57,-108,-94,-101,-94,-92,-109,-57,-124,-136,-142,-135,-141,-65,-67,-66,-57,-135,-142,-134,-57,-95,-107,-104,-102,-57,-108,-114,-108,-120,-95,-110,-103,-92,-109,-98,-104,-103,-120,-105,-90,-96,-94,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-57,-136,-57,-57,-144,-129,-126,-139,-126,-57,-136,-71,-95,-110,-103,-92,-109,-98,-104,-103,-120,-105,-90,-96,-94,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-120,-98,-93,-57,-86,-57,-64,-112,-120,-108,-114,-108,-73,-74,-120,-105,-73,-74,-120,-104,-74,-73,-64,-57,-57,-122,-135,-125,-57,-95,-110,-103,-92,-109,-98,-104,-103,-120,-105,-90,-96,-94,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-120,-98,-93,-57,-130,-135,-57,-65,-57,-140,-126,-133,-126,-124,-141,-57,-95,-110,-103,-92,-109,-98,-104,-103,-120,-105,-90,-96,-94,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-120,-98,-93,-57,-127,-139,-136,-134,-57,-108,-114,-108,-120,-107,-104,-101,-94,-120,-107,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-57,-141,-76,-57,-144,-129,-126,-139,-126,-57,-141,-76,-71,-139,-136,-133,-126,-120,-130,-125,-57,-86,-57,-64,-144,-137,-140,-122,-125,-134,-130,-135,-64,-66,-57,18748</LX0101>
+  <LX0102 />
+  <LX0103 />
+  <LX0105 />
+  <LX0108 />
+  <LX0104 />
+  <LX0106 />
+  <LX0107 />
+ </LX01>
+</L00>
+
+
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Set-Cookie: JSESSIONID=AC210AB9FE06CFE5AB5DBEA7DE82A37B; Path=/fluxWmsV3Serv/; HttpOnly
+_SRV_ENCODING: UTF-8
+RESULT: 10
+Content-Type: text/plain;charset=UTF-8
+Transfer-Encoding: chunked
+Date: Sat, 04 Apr 2026 08:14:22 GMT
+
+<?xml version="1.0" encoding="UTF-8"?>
+<ROOT-OUT>
+  <RETURN-DATA DATA-SIZE="1">
+    <DATA-ITEM>
+      <NUM>1</NUM>
+    </DATA-ITEM>
+  </RETURN-DATA>
+  <RETURN-MESSAGE>
+    <MESSAGE-ITEM>0000Get Record Success,Return 1 Records.</MESSAGE-ITEM>
+    <MESSAGE-CODE>0000</MESSAGE-CODE>
+    <MESSAGE-MESSAGE>0000Get Record Success,Return 1 Records.</MESSAGE-MESSAGE>
+    <MESSAGE-SQL />
+    <MESSAGE-TOTALCOUNT>1</MESSAGE-TOTALCOUNT>
+    <MESSAGE-PAGEINDEX>1</MESSAGE-PAGEINDEX>
+    <MESSAGE-PAGESIZE>100</MESSAGE-PAGESIZE>
+    <MESSAGE-MAINKEY />
+    <MESSAGE-ORDERBYLIST />
+  </RETURN-MESSAGE>
+</ROOT-OUT>
+
+
+POST /fluxWmsV3Serv/sqlquery.do?reqvar=query HTTP/1.1
+Content-type: text/xml; charset=UTF-8
+RCTS001: -77,-76,-74,152
+_RCP_ENCODING: GBK
+TORCS001: MzQzODJjMzUzMDJjMzQzODJjMzQzODJjMzUzMDJjMzUzNzJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzQzOTJjMzUzNTJjMzUzNTJjMzUzMzJjMzUzMDJjMzUzNzJjMzQzODJjMzUzMjJjMzUzMzJjMzUzNzJjMzQzODJjMzQzODJjMzQzOQ==
+TORCS002: 1775290462595
+TORCS003: 0a48cab779c1425d24038f8bc2b9fd42
+User-Agent: Jakarta Commons-HttpClient/3.1
+Host: wms.toread.com.cn:18686
+Content-Length: 1695
+
+<?xml version="1.0" encoding="GBK"?>
+<L00>
+ <L0A00>BME2S</L0A00>
+ <L0A01>-128,-126,-141,-107,-126,-124,-136,-139,-125,927</L0A01>
+ <L0A02>-96,-91,-100,212</L0A02>
+ <L0A03 />
+ <L0A04>-73,-75,-73,-73,-75,-82,301</L0A04>
+ <L0A05>-92,-103,145</L0A05>
+ <L0A06>-108,-94,-92,219</L0A06>
+ <L0A07>-140,-138,-133,-138,-142,-126,-139,-146,902</L0A07>
+ <L0A08>-138,-142,-126,-139,-146,566</L0A08>
+ <L01>
+  <L02 />
+ </L01>
+ <LX01>
+  <LX0101>-57,-108,-94,-101,-94,-92,-109,-57,-124,-136,-142,-135,-141,-65,-67,-66,-57,-135,-142,-134,-57,-95,-107,-104,-102,-57,-108,-114,-108,-120,-95,-110,-103,-92,-109,-98,-104,-103,-120,-105,-90,-96,-94,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-57,-136,-57,-57,-144,-129,-126,-139,-126,-57,-136,-71,-95,-110,-103,-92,-109,-98,-104,-103,-120,-105,-90,-96,-94,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-120,-98,-93,-57,-86,-57,-64,-112,-120,-108,-114,-108,-73,-76,-120,-105,-73,-74,-120,-104,-73,-74,-64,-57,-57,-122,-135,-125,-57,-95,-110,-103,-92,-109,-98,-104,-103,-120,-105,-90,-96,-94,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-120,-98,-93,-57,-130,-135,-57,-65,-57,-140,-126,-133,-126,-124,-141,-57,-95,-110,-103,-92,-109,-98,-104,-103,-120,-105,-90,-96,-94,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-120,-98,-93,-57,-127,-139,-136,-134,-57,-108,-114,-108,-120,-107,-104,-101,-94,-120,-107,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-57,-141,-76,-57,-144,-129,-126,-139,-126,-57,-141,-76,-71,-139,-136,-133,-126,-120,-130,-125,-57,-86,-57,-64,-144,-137,-140,-122,-125,-134,-130,-135,-64,-66,-57,18750</LX0101>
+  <LX0102 />
+  <LX0103 />
+  <LX0105 />
+  <LX0108 />
+  <LX0104 />
+  <LX0106 />
+  <LX0107 />
+ </LX01>
+</L00>
+
+
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Set-Cookie: JSESSIONID=D0F94ECC288918314FFECF8058468040; Path=/fluxWmsV3Serv/; HttpOnly
+_SRV_ENCODING: UTF-8
+RESULT: 10
+Content-Type: text/plain;charset=UTF-8
+Transfer-Encoding: chunked
+Date: Sat, 04 Apr 2026 08:14:22 GMT
+
+<?xml version="1.0" encoding="UTF-8"?>
+<ROOT-OUT>
+  <RETURN-DATA DATA-SIZE="1">
+    <DATA-ITEM>
+      <NUM>0</NUM>
+    </DATA-ITEM>
+  </RETURN-DATA>
+  <RETURN-MESSAGE>
+    <MESSAGE-ITEM>0000Get Record Success,Return 1 Records.</MESSAGE-ITEM>
+    <MESSAGE-CODE>0000</MESSAGE-CODE>
+    <MESSAGE-MESSAGE>0000Get Record Success,Return 1 Records.</MESSAGE-MESSAGE>
+    <MESSAGE-SQL />
+    <MESSAGE-TOTALCOUNT>1</MESSAGE-TOTALCOUNT>
+    <MESSAGE-PAGEINDEX>1</MESSAGE-PAGEINDEX>
+    <MESSAGE-PAGESIZE>100</MESSAGE-PAGESIZE>
+    <MESSAGE-MAINKEY />
+    <MESSAGE-ORDERBYLIST />
+  </RETURN-MESSAGE>
+</ROOT-OUT>
+
+
+POST /fluxWmsV3Serv/sqlquery.do?reqvar=query HTTP/1.1
+Content-type: text/xml; charset=UTF-8
+RCTS001: -77,-76,-74,152
+_RCP_ENCODING: GBK
+TORCS001: MzQzODJjMzUzMDJjMzQzODJjMzQzODJjMzUzMDJjMzUzNzJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzQzOTJjMzUzNTJjMzUzNTJjMzUzMzJjMzUzMDJjMzUzNzJjMzQzODJjMzUzMjJjMzUzMzJjMzUzNzJjMzQzODJjMzQzODJjMzQzOQ==
+TORCS002: 1775290462653
+TORCS003: d91389b6a645b8dbec30316e285033d0
+User-Agent: Jakarta Commons-HttpClient/3.1
+Host: wms.toread.com.cn:18686
+Content-Length: 1695
+
+<?xml version="1.0" encoding="GBK"?>
+<L00>
+ <L0A00>BME2S</L0A00>
+ <L0A01>-128,-126,-141,-107,-126,-124,-136,-139,-125,927</L0A01>
+ <L0A02>-96,-91,-100,212</L0A02>
+ <L0A03 />
+ <L0A04>-73,-75,-73,-73,-75,-82,301</L0A04>
+ <L0A05>-92,-103,145</L0A05>
+ <L0A06>-108,-94,-92,219</L0A06>
+ <L0A07>-140,-138,-133,-138,-142,-126,-139,-146,902</L0A07>
+ <L0A08>-138,-142,-126,-139,-146,566</L0A08>
+ <L01>
+  <L02 />
+ </L01>
+ <LX01>
+  <LX0101>-57,-108,-94,-101,-94,-92,-109,-57,-124,-136,-142,-135,-141,-65,-67,-66,-57,-135,-142,-134,-57,-95,-107,-104,-102,-57,-108,-114,-108,-120,-95,-110,-103,-92,-109,-98,-104,-103,-120,-105,-90,-96,-94,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-57,-136,-57,-57,-144,-129,-126,-139,-126,-57,-136,-71,-95,-110,-103,-92,-109,-98,-104,-103,-120,-105,-90,-96,-94,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-120,-98,-93,-57,-86,-57,-64,-112,-120,-108,-114,-108,-73,-75,-120,-105,-73,-74,-120,-104,-73,-74,-64,-57,-57,-122,-135,-125,-57,-95,-110,-103,-92,-109,-98,-104,-103,-120,-105,-90,-96,-94,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-120,-98,-93,-57,-130,-135,-57,-65,-57,-140,-126,-133,-126,-124,-141,-57,-95,-110,-103,-92,-109,-98,-104,-103,-120,-105,-90,-96,-94,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-120,-98,-93,-57,-127,-139,-136,-134,-57,-108,-114,-108,-120,-107,-104,-101,-94,-120,-107,-120,-104,-105,-94,-107,-90,-109,-98,-104,-103,-57,-141,-76,-57,-144,-129,-126,-139,-126,-57,-141,-76,-71,-139,-136,-133,-126,-120,-130,-125,-57,-86,-57,-64,-144,-137,-140,-122,-125,-134,-130,-135,-64,-66,-57,18749</LX0101>
+  <LX0102 />
+  <LX0103 />
+  <LX0105 />
+  <LX0108 />
+  <LX0104 />
+  <LX0106 />
+  <LX0107 />
+ </LX01>
+</L00>
+
+
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Set-Cookie: JSESSIONID=DEB2973CB50DE78923E751C88E956680; Path=/fluxWmsV3Serv/; HttpOnly
+_SRV_ENCODING: UTF-8
+RESULT: 10
+Content-Type: text/plain;charset=UTF-8
+Transfer-Encoding: chunked
+Date: Sat, 04 Apr 2026 08:14:22 GMT
+
+<?xml version="1.0" encoding="UTF-8"?>
+<ROOT-OUT>
+  <RETURN-DATA DATA-SIZE="1">
+    <DATA-ITEM>
+      <NUM>1</NUM>
+    </DATA-ITEM>
+  </RETURN-DATA>
+  <RETURN-MESSAGE>
+    <MESSAGE-ITEM>0000Get Record Success,Return 1 Records.</MESSAGE-ITEM>
+    <MESSAGE-CODE>0000</MESSAGE-CODE>
+    <MESSAGE-MESSAGE>0000Get Record Success,Return 1 Records.</MESSAGE-MESSAGE>
+    <MESSAGE-SQL />
+    <MESSAGE-TOTALCOUNT>1</MESSAGE-TOTALCOUNT>
+    <MESSAGE-PAGEINDEX>1</MESSAGE-PAGEINDEX>
+    <MESSAGE-PAGESIZE>100</MESSAGE-PAGESIZE>
+    <MESSAGE-MAINKEY />
+    <MESSAGE-ORDERBYLIST />
+  </RETURN-MESSAGE>
+</ROOT-OUT>
+
+
+POST /fluxWmsV3Serv/common.do?reqvar=getMaxWHNum HTTP/1.1
+Content-type: text/xml; charset=UTF-8
+RCTS001: -77,-76,-74,152
+_RCP_ENCODING: GBK
+TORCS001: MzQzODJjMzUzMDJjMzQzODJjMzQzODJjMzUzMDJjMzUzNzJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzQzOTJjMzUzNTJjMzUzNTJjMzUzMzJjMzUzMDJjMzUzNzJjMzQzODJjMzUzMjJjMzUzMzJjMzUzNzJjMzQzODJjMzQzODJjMzQzOQ==
+TORCS002: 1775290463795
+TORCS003: ad66286485ba13fe1ce69b8218ab2218
+User-Agent: Jakarta Commons-HttpClient/3.1
+Host: wms.toread.com.cn:18686
+Content-Length: 1107
+
+<?xml version="1.0" encoding="GBK"?>
+<L00>
+ <L0A00>BME1O</L0A00>
+ <L0A01>-126,-145,-124,-142,-141,-126,-108,-138,-133,958</L0A01>
+ <L0A02>-96,-91,-100,212</L0A02>
+ <L0A03 />
+ <L0A04>-73,-75,-73,-73,-75,-82,301</L0A04>
+ <L0A05>-92,-103,145</L0A05>
+ <L0A06>-108,-94,-92,219</L0A06>
+ <L0A07>-124,-136,-134,-134,-136,-135,649</L0A07>
+ <L0A08>-128,-126,-141,-102,-122,-145,-112,-97,-103,-142,-134,1077</L0A08>
+ <L01>
+  <L02 L02A03="MAP" L02A05="-120,-134,-122,-130,-135,-120,-134,-122,-137,-120,1024" L02A06="-73,-69,-100,-94,-114,-92,-104,-101,-110,-102,-103,-108,-69,-101,-104,-96,-98,-103,-112,-90,-107,-94,-97,-104,-110,-108,-94,-98,-93,-69,-104,-105,-94,-107,-90,-109,-98,-104,-103,-95,-101,-90,-96,-95,-104,-107,-108,-94,-107,-111,-94,-107,-69,-109,-90,-91,-101,-94,-103,-90,-102,-94,-69,-90,-110,-109,-104,-107,-104,-112,5138">
+   <CF1 />
+   <CF2>-109,-99,-103,-93,-92,-112,-102,-108,618</CF2>
+   <CF3 />
+   <CF4 />
+   <CF5 />
+  </L02>
+ </L01>
+ <LX01>
+  <LX0101 />
+  <LX0102 />
+  <LX0103 />
+  <LX0105 />
+  <LX0108 />
+  <LX0104 />
+  <LX0106 />
+  <LX0107 />
+ </LX01>
+</L00>
+
+
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Set-Cookie: JSESSIONID=7FCD939D667E1E592B15A31EBA0A68EE; Path=/fluxWmsV3Serv/; HttpOnly
+_SRV_ENCODING: UTF-8
+RESULT: 0000
+Content-Type: text/plain;charset=UTF-8
+Transfer-Encoding: chunked
+Date: Sat, 04 Apr 2026 08:14:23 GMT
+
+<?xml version="1.0" encoding="UTF-8"?>
+<ROOT-OUT>
+  <RETURN-DATA>
+    <DATA-ITEM />
+  </RETURN-DATA>
+  <RETURN-MESSAGE>
+    <MESSAGE-ITEM>000013,15</MESSAGE-ITEM>
+  </RETURN-MESSAGE>
+</ROOT-OUT>
+
+
+POST /fluxWmsV3Serv/common.do?reqvar=getCustomizedClientID HTTP/1.1
+Content-type: text/xml; charset=UTF-8
+RCTS001: -77,-76,-74,152
+_RCP_ENCODING: GBK
+TORCS001: MzQzODJjMzUzMDJjMzQzODJjMzQzODJjMzUzMDJjMzUzNzJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzQzOTJjMzUzNTJjMzUzNTJjMzUzMzJjMzUzMDJjMzUzNzJjMzQzODJjMzUzMjJjMzUzMzJjMzUzNzJjMzQzODJjMzQzODJjMzQzOQ==
+TORCS002: 1775290463854
+TORCS003: ce2a8eca334a3e4a90b366500edcaaf1
+User-Agent: Jakarta Commons-HttpClient/3.1
+Host: wms.toread.com.cn:18686
+Content-Length: 1156
+
+<?xml version="1.0" encoding="GBK"?>
+<L00>
+ <L0A00>BME1O</L0A00>
+ <L0A01>-126,-145,-124,-142,-141,-126,-108,-138,-133,958</L0A01>
+ <L0A02>-96,-91,-100,212</L0A02>
+ <L0A03 />
+ <L0A04>-73,-75,-73,-73,-75,-82,301</L0A04>
+ <L0A05>-92,-103,145</L0A05>
+ <L0A06>-112,-102,-108,247</L0A06>
+ <L0A07>-124,-136,-134,-134,-136,-135,649</L0A07>
+ <L0A08>-128,-126,-141,-92,-142,-140,-141,-136,-134,-130,-147,-126,-125,-92,-133,-130,-126,-135,-141,-98,-93,2131</L0A08>
+ <L01>
+  <L02 L02A03="MAP" L02A05="-120,-134,-122,-130,-135,-120,-134,-122,-137,-120,1024" L02A06="-73,-69,-100,-94,-114,-92,-104,-101,-110,-102,-103,-108,-69,-101,-104,-96,-98,-103,-112,-90,-107,-94,-97,-104,-110,-108,-94,-98,-93,-69,-104,-105,-94,-107,-90,-109,-98,-104,-103,-95,-101,-90,-96,-95,-104,-107,-108,-94,-107,-111,-94,-107,-69,-109,-90,-91,-101,-94,-103,-90,-102,-94,-69,-90,-110,-109,-104,-107,-104,-112,5138">
+   <CF1 />
+   <CF2>-109,-99,-103,-93,-92,-112,-102,-108,618</CF2>
+   <CF3 />
+   <CF4 />
+   <CF5 />
+  </L02>
+ </L01>
+ <LX01>
+  <LX0101 />
+  <LX0102 />
+  <LX0103 />
+  <LX0105 />
+  <LX0108 />
+  <LX0104 />
+  <LX0106 />
+  <LX0107 />
+ </LX01>
+</L00>
+
+
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Set-Cookie: JSESSIONID=F49DD4DB2E82BF36B5C42B43AE5DD0CC; Path=/fluxWmsV3Serv/; HttpOnly
+_SRV_ENCODING: UTF-8
+Content-Type: text/plain;charset=UTF-8
+Transfer-Encoding: chunked
+Date: Sat, 04 Apr 2026 08:14:23 GMT
+
+<?xml version="1.0" encoding="UTF-8"?>
+<ROOT-OUT>
+  <RETURN-DATA>
+    <DATA-ITEM />
+  </RETURN-DATA>
+  <RETURN-MESSAGE>
+    <MESSAGE-ITEM>0000</MESSAGE-ITEM>
+  </RETURN-MESSAGE>
+</ROOT-OUT>
+
+
+POST /fluxWmsV3Serv/common.do?reqvar=getAttachmentsUploadDir HTTP/1.1
+Content-type: text/xml; charset=UTF-8
+RCTS001: -77,-76,-74,152
+_RCP_ENCODING: GBK
+TORCS001: MzQzODJjMzUzMDJjMzQzODJjMzQzODJjMzUzMDJjMzUzNzJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzkzNTJjMzQzOTJjMzUzNTJjMzUzNTJjMzUzMzJjMzUzMDJjMzUzNzJjMzQzODJjMzUzMjJjMzUzMzJjMzUzNzJjMzQzODJjMzQzODJjMzQzOQ==
+TORCS002: 1775290463908
+TORCS003: c838de09ae6412fd234f894ee5f56718
+User-Agent: Jakarta Commons-HttpClient/3.1
+Host: wms.toread.com.cn:18686
+Content-Length: 1168
+
+<?xml version="1.0" encoding="GBK"?>
+<L00>
+ <L0A00>BME1O</L0A00>
+ <L0A01>-126,-145,-124,-142,-141,-126,-108,-138,-133,958</L0A01>
+ <L0A02>-96,-91,-100,212</L0A02>
+ <L0A03 />
+ <L0A04>-73,-75,-73,-73,-75,-82,301</L0A04>
+ <L0A05>-92,-103,145</L0A05>
+ <L0A06>-112,-102,-108,247</L0A06>
+ <L0A07>-124,-136,-134,-134,-136,-135,649</L0A07>
+ <L0A08>-128,-126,-141,-90,-141,-141,-122,-124,-129,-134,-126,-135,-141,-140,-110,-137,-133,-136,-122,-125,-93,-130,-139,2368</L0A08>
+ <L01>
+  <L02 L02A03="MAP" L02A05="-120,-134,-122,-130,-135,-120,-134,-122,-137,-120,1024" L02A06="-73,-69,-100,-94,-114,-92,-104,-101,-110,-102,-103,-108,-69,-101,-104,-96,-98,-103,-112,-90,-107,-94,-97,-104,-110,-108,-94,-98,-93,-69,-104,-105,-94,-107,-90,-109,-98,-104,-103,-95,-101,-90,-96,-95,-104,-107,-108,-94,-107,-111,-94,-107,-69,-109,-90,-91,-101,-94,-103,-90,-102,-94,-69,-90,-110,-109,-104,-107,-104,-112,5138">
+   <CF1 />
+   <CF2>-109,-99,-103,-93,-92,-112,-102,-108,618</CF2>
+   <CF3 />
+   <CF4 />
+   <CF5 />
+  </L02>
+ </L01>
+ <LX01>
+  <LX0101 />
+  <LX0102 />
+  <LX0103 />
+  <LX0105 />
+  <LX0108 />
+  <LX0104 />
+  <LX0106 />
+  <LX0107 />
+ </LX01>
+</L00>
+
+
